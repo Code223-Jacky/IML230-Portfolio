@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Selected Works — Jacky Xing — IML230</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f1ebe0; --ink:#1f1d1c; --char:#1c1b1a; --burg:#6e1c28; --muted:#7b746a; --line:rgba(31,29,28,.22);
+  --serif:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --sans:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --pw:1280px; --ph:720px; --m:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:#3a3836;font-family:var(--serif);color:var(--ink)}
+img{display:block;max-width:100%}
+
+
+.page{position:relative;width:var(--pw);height:var(--ph);margin:32px auto;overflow:hidden;background:var(--paper);color:var(--ink);
+  break-after:page;page-break-after:always;break-inside:avoid;page-break-inside:avoid;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.page.dark{background:var(--char);color:var(--paper)}
+.page:last-of-type{break-after:auto;page-break-after:auto}
+.folio{position:absolute;left:var(--m);right:var(--m);bottom:28px;display:flex;justify-content:space-between;
+  font:500 9.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.dark .folio{color:rgba(241,235,224,.5)}
+
+
+.kicker{font:500 10px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--burg)}
+.dark .kicker{color:#c46a76}
+h1,h2,h3{font-weight:300;letter-spacing:-.01em;line-height:1.02}
+h2{font-size:54px}
+h3{font-size:26px;font-weight:400}
+p{font-size:17px;line-height:1.55;font-weight:400}
+.small{font:400 11px/1.6 var(--sans);letter-spacing:.02em;color:var(--muted)}
+.dark .small{color:rgba(241,235,224,.6)}
+.cap{font:500 9px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.dark .cap{color:rgba(241,235,224,.55)}
+.rule{width:44px;height:1px;background:var(--burg);margin:22px 0}
+.facts{font:400 11px/1.5 var(--sans);border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.facts b{font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:9px;color:var(--muted)}
+.dark .facts,.dark .facts div{border-color:rgba(241,235,224,.2)}
+.art{box-shadow:0 14px 40px rgba(0,0,0,.35)}   /* artwork is never cropped or filtered */
+
+/* ---- detail crops: non-destructive zoom of the original file ---- */
+.detail{background-repeat:no-repeat;background-size:var(--z) auto;background-position:var(--x) var(--y);box-shadow:0 8px 22px rgba(0,0,0,.22)}
+
+/* ---- PAGE 1 ---- */
+.cover .tl{position:absolute;left:var(--m);top:56px}
+.cover h1{position:absolute;left:var(--m);bottom:150px;font-size:168px;font-style:italic;line-height:.86}
+.cover .who{position:absolute;left:var(--m);bottom:56px;display:flex;gap:72px}
+.cover .who span{display:block}
+.cover .bar{position:absolute;right:var(--m);top:0;width:1px;height:100%;background:var(--line)}
+.cover .sq{position:absolute;right:calc(var(--m) - 5px);top:56px;width:11px;height:11px;background:var(--burg)}
+
+/* ---- PAGE 2 ---- */
+.toc{position:absolute;left:var(--m);top:var(--m);width:430px}
+.toc ol{list-style:none;margin-top:34px;border-top:1px solid var(--line)}
+.toc li{display:grid;grid-template-columns:44px 1fr auto;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.toc li i{font:500 10px var(--sans);letter-spacing:.18em;color:var(--burg);font-style:normal}
+.toc li strong{font-weight:400;font-size:27px;line-height:1.1}
+.toc li em{display:block;font:400 10.5px var(--sans);color:var(--muted);margin-top:5px;font-style:normal;letter-spacing:.04em}
+.toc li span{font:500 10px var(--sans);letter-spacing:.16em;color:var(--muted)}
+.intro{position:absolute;left:640px;right:var(--m);top:var(--m)}
+.intro .lede{font-size:38px;line-height:1.14;font-weight:300;margin:26px 0 30px}
+.intro .lede em{color:var(--burg)}
+.intro p{max-width:470px}
+
+/* ---- PAGES 3 & 5: featured artwork ---- */
+.feature{position:absolute;inset:0;display:grid;padding:48px var(--m) 64px}
+.feature.mood{grid-template-columns:380px 416px 1fr;gap:64px;align-items:center}
+.feature.mood .art{height:608px;width:405px;margin:0 auto}
+.feature.mood .art img{width:100%;height:100%}
+.feature h2 em{font-style:italic}
+.feature.orient{grid-template-columns:405px 1fr;gap:96px;align-items:center}
+.feature.orient .art{height:608px;width:405px}
+.feature.orient .art img{width:100%;height:100%}
+.feature .txt{max-width:420px}
+
+/* ---- PAGE 4 ---- */
+.p4{position:absolute;inset:0;padding:var(--m);display:grid;grid-template-columns:340px 1fr;gap:64px}
+.p4 .stmt p{margin-top:0;font-size:16.5px}
+.p4 .stmt p+p{margin-top:14px}
+.p4 .grid{display:grid;grid-template-columns:300px 1fr;grid-auto-rows:min-content;gap:26px 32px;align-content:start}
+.p4 .banner{grid-column:1/3}
+.d-title{--z:144.5%;--x:50%;--y:10.8%;aspect-ratio:6.4/1}   /* crop 640×100 of 896×1344 */
+.d-figure{--z:248%;--x:47.2%;--y:34.5%;aspect-ratio:4/5}    /* crop 360×450 */
+.d-credits{--z:124.4%;--x:50%;--y:99.8%;aspect-ratio:4.4/1}   /* crop 700×160 */
+
+/* ---- PAGE 6 ---- */
+.p6{position:absolute;inset:0;padding:var(--m)}
+.p6 header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:20px}
+.p6 .row1{display:flex;gap:26px;align-items:flex-start}
+.p6 .row1 figure{flex:none}
+.p6 .row1 img{height:170px;width:auto;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.p6 .row2{display:grid;grid-template-columns:330px 300px 1fr;gap:30px;margin-top:22px;align-items:start}
+.p6 .row2 img{width:100%;height:auto;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.d-ctitle{--z:116.3%;--x:50%;--y:23.3%;aspect-ratio:3.1/1}
+.d-train{--z:100%;--x:0%;--y:75%;aspect-ratio:4.17/1;margin-top:14px}
+
+/* ---- PAGE 7 ---- */
+.p7{position:absolute;inset:0;padding:var(--m);display:grid;grid-template-columns:1fr 330px;gap:56px;align-items:center}
+.p7 .plate img{width:100%;height:auto;filter:drop-shadow(0 18px 28px rgba(0,0,0,.35))}
+
+/* ---- PAGE 8 ---- */
+.p8{position:absolute;inset:0;padding:var(--m);display:grid;grid-template-columns:1fr 480px;gap:80px;align-items:end;padding-bottom:84px}
+.p8 h2{font-size:110px;font-style:italic;font-weight:300;line-height:.9}
+.p8 .credits div{padding:14px 0;border-top:1px solid rgba(241,235,224,.2)}
+.p8 .credits strong{display:block;font-weight:400;font-size:21px}
+
+/* ---- per-project themes (colours sampled from each original artwork) ---- */
+.t-mood{background:#14231d;color:#f1e8d2}
+.t-orient{background:#0a0a0a;color:#f3ece0}
+.t-mood .kicker{color:#d6b56f}.t-orient .kicker{color:#c4222c}
+.t-mood .rule{background:#d6b56f}.t-orient .rule{background:#c4222c}
+.t-mood .folio,.t-mood .cap,.t-mood .small,.t-mood .facts b{color:rgba(241,232,210,.6)}
+.t-orient .folio,.t-orient .cap,.t-orient .small,.t-orient .facts b{color:rgba(243,236,224,.55)}
+.t-mood .facts,.t-mood .facts div,.t-orient .facts,.t-orient .facts div{border-color:rgba(255,255,255,.2)}
+.t-mood .art,.t-orient .art{box-shadow:0 0 0 1px rgba(255,255,255,.16)}
+.t-mood .detail,.t-orient .detail,.t-orient .row1 img,.t-orient .row2 img{box-shadow:0 0 0 1px rgba(255,255,255,.16)}
+.t-plate{color:#14213a}
+.t-plate .kicker{color:#b8531d}.t-plate .rule{background:#d9792f}
+.t-plate .tag{font:500 9px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#b8531d}
+
+/* ---- screen-only hint ---- */
+.hint{max-width:var(--pw);margin:24px auto 0;font:400 12px/1.5 var(--sans);color:#d8d2c6}
+
+/* ---- PRINT ---- */
+@page{size:1280px 720px;margin:0}
+@media print{
+  html,body{background:none;width:var(--pw)}
+  .page{margin:0;box-shadow:none}
+  .hint{display:none}
+  figure,.art,.detail,li,.facts{break-inside:avoid;page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 1 · COVER ============ -->
+<section class="page cover">
+  <div class="kicker tl">IML230 &nbsp;·&nbsp; Introduction to Visual Design</div>
+  <div class="bar"></div><div class="sq"></div>
+  <h1>Selected<br>Works</h1>
+  <div class="who">
+    <div><span class="cap" style="margin:0 0 6px">Designer</span><span style="font-size:26px">Jacky Xing</span></div>
+    <div><span class="cap" style="margin:0 0 6px">Course</span><span style="font-size:26px">IML230</span></div>
+    <div><span class="cap" style="margin:0 0 6px">Term</span><span style="font-size:26px">Fall 2026</span></div>
+  </div>
+</section>
+
+<!-- ============ 2 · CONTENTS + INTRO ============ -->
+<section class="page">
+  <div class="toc">
+    <div class="kicker">Contents</div>
+    <ol>
+      <li><i>01</i><div><strong>In the Mood for Love</strong><em>Film poster redesign</em></div><span>03–04</span></li>
+      <li><i>02</i><div><strong>Murder on the Orient Express</strong><em>Book cover design</em></div><span>05–06</span></li>
+      <li><i>03</i><div><strong>California License Plate</strong><em>Redesign</em></div><span>07</span></li>
+    </ol>
+  </div>
+  <div class="intro">
+    <div class="kicker">Introduction</div>
+    <!-- EDIT: replace with your own words -->
+    <p class="lede">Three projects, three <em>visual identities</em>.</p>
+    <p>These three projects explore different ways of communicating through visual design. Although they belong to different mediums, I approached all of them with a similar interest in how typography, color, and composition shape the way we interpret an image. Whether I was redesigning a film poster, creating a book cover, or reimagining a license plate, I wanted each design to have its own identity while remaining clear and intentional.</p>
+  </div>
+  <div class="folio"><span>Jacky Xing — Selected Works</span><span>02 / 08</span></div>
+</section>
+
+<!-- ============ 3 · IN THE MOOD FOR LOVE (FEATURE) ============ -->
+<section class="page t-mood">
+  <div class="feature mood">
+    <div class="txt">
+      <div class="kicker">Featured project 01</div>
+      <div class="rule"></div>
+      <h2>In the Mood<br><em>for Love</em></h2>
+      <p style="margin-top:22px;max-width:330px">A redesign of the film poster for Wong Kar-wai’s 2000 film.</p>
+    </div>
+    <figure class="art"><img src="assets/mood-poster.jpg" alt="In the Mood for Love — redesigned film poster"></figure>
+    <div class="facts">
+      <div><b>Project</b><span>Film poster redesign</span></div>
+      <div><b>Film</b><span>In the Mood for Love</span></div>
+      <div><b>Director</b><span>Wong Kar-wai</span></div>
+      <div><b>Course</b><span>IML230</span></div>
+      <div><b>Term</b><span>Fall 2026</span></div>
+    </div>
+  </div>
+  <div class="folio"><span>Jacky Xing — Selected Works</span><span>03 / 08</span></div>
+</section>
+
+<!-- ============ 4 · MOOD FOR LOVE: STATEMENT + DETAILS ============ -->
+<section class="page t-mood">
+  <div class="p4">
+    <div class="stmt">
+      <div class="kicker">Design statement</div>
+      <div class="rule"></div>
+      <h3 style="margin-bottom:22px">Feelings can creep up just like that.</h3>
+      <p>For this poster, I wanted to capture the restrained emotions and visual atmosphere of Wong Kar-wai's "In the Mood for Love". I chose a deep green background to contrast with the warm red and orange tones of the film still, while the gold typography adds a sense of elegance and nostalgia. Rather than showing an obvious romantic moment, I used an image of Su Li-zhen looking back, suggesting hesitation and unspoken feelings. I wanted the poster to communicate the mood of the film without revealing its story directly.</p>
+    </div>
+    <div class="grid">
+      <figure class="banner"><div class="detail d-title" style="background-image:url(assets/mood-poster.jpg)"></div><figcaption class="cap">Detail 01 — Title lettering</figcaption></figure>
+      <figure><div class="detail d-figure" style="background-image:url(assets/mood-poster.jpg)"></div><figcaption class="cap">Detail 02 — Photograph</figcaption></figure>
+      <figure><div class="detail d-credits" style="background-image:url(assets/mood-poster.jpg)"></div><figcaption class="cap">Detail 03 — Tagline &amp; credits</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="folio"><span>In the Mood for Love</span><span>04 / 08</span></div>
+</section>
+
+<!-- ============ 5 · ORIENT EXPRESS COVER ============ -->
+<section class="page t-orient">
+  <div class="feature orient">
+    <figure class="art"><img src="assets/orient-cover.jpg" alt="Murder on the Orient Express — book cover design"></figure>
+    <div class="txt">
+      <div class="kicker">Project 02 · Book cover design</div>
+      <div class="rule"></div>
+      <h2>Murder on the<br><em>Orient Express</em></h2>
+      <p style="margin:22px 0 26px">A cover design for Agatha Christie’s 1934 novel.</p>
+      <p class="small" style="font-size:12px">For this book cover, I wanted to create a sense of mystery without revealing the crime itself. I used a black background to suggest darkness and uncertainty, while the red silhouette of the train creates a strong focal point. The white serif typography gives the cover a more classical appearance, reflecting the period of the novel. I also added small white dots to suggest falling snow, referencing the isolated setting of the story. My goal was to make the cover feel simple but unsettling.</p>
+    </div>
+  </div>
+  <div class="folio"><span>Jacky Xing — Selected Works</span><span>05 / 08</span></div>
+</section>
+
+<!-- ============ 6 · ORIENT EXPRESS PROCESS + DETAILS ============ -->
+<section class="page t-orient">
+  <div class="p6">
+    <header>
+      <div><div class="kicker">Murder on the Orient Express</div><h3 style="margin-top:10px;font-size:40px">From sketch to cover</h3></div>
+      <p class="small" style="max-width:300px;text-align:right">Concept sketches A–C and an early design direction.</p>
+    </header>
+    <div class="row1">
+      <figure><img src="assets/orient-sketch-a.jpg" alt="Concept sketch A"><figcaption class="cap">A — Setting &amp; isolation</figcaption><p class="small" style="max-width:300px;margin-top:4px">Focuses on the physical setting of the story and the isolation created by the snowstorm.</p></figure>
+      <figure><img src="assets/orient-sketch-b.jpg" alt="Concept sketch B"><figcaption class="cap">B — Symbol of the crime</figcaption><p class="small" style="max-width:240px;margin-top:4px">Uses a more direct symbol of the crime: knife and blood mark.</p></figure>
+      <figure><img src="assets/orient-sketch-c.jpg" alt="Concept sketch C"><figcaption class="cap">C — Vintage railway ticket</figcaption><p class="small" style="max-width:230px;margin-top:4px">Treats the entire cover like a vintage railway ticket to emphasize the period and travel setting.</p></figure>
+    </div>
+    <div class="row2">
+      <figure><img src="assets/orient-early-direction.jpg" alt="Early design direction in Photoshop"><figcaption class="cap">Early design direction</figcaption></figure>
+      <figure><div class="detail d-ctitle" style="background-image:url(assets/orient-cover.jpg)"></div><figcaption class="cap">Detail — Title</figcaption>
+        <div class="detail d-train" style="background-image:url(assets/orient-cover.jpg)"></div><figcaption class="cap">Detail — Train &amp; snow</figcaption></figure>
+    </div>
+  </div>
+  <div class="folio"><span>Murder on the Orient Express</span><span>06 / 08</span></div>
+</section>
+
+<!-- ============ 7 · CALIFORNIA LICENSE PLATE ============ -->
+<section class="page t-plate">
+  <div class="p7">
+    <figure class="plate"><img src="assets/ca-plate.png" alt="California license plate redesign"></figure>
+    <div>
+      <div class="kicker">Project 03 · Redesign</div>
+      <div class="rule"></div>
+      <h2 style="font-size:46px">California<br><em>License Plate</em></h2>
+      <p style="margin:22px 0 14px;font-size:16px"><span class="tag">Visual identity</span><br>For my California license plate redesign, I wanted to represent the state's natural landscape rather than its usual coastal imagery. I used simplified mountain silhouettes and a warm orange sunset against a dark navy-blue background. The contrast creates a recognizable image while keeping the overall design minimal.</p>
+      <p style="font-size:16px"><span class="tag">Legibility</span><br>Since a license plate must be readable from a distance, I made the identification number the largest and most prominent element. The white lettering contrasts clearly with the dark background, while the landscape illustration stays below the text to avoid interfering with readability.</p>
+    </div>
+  </div>
+  <div class="folio"><span>Jacky Xing — Selected Works</span><span>07 / 08</span></div>
+</section>
+
+<!-- ============ 8 · CLOSING + CREDITS ============ -->
+<section class="page dark">
+  <div class="p8">
+    <div>
+      <div class="kicker">Thank you</div>
+      <h2 style="margin-top:26px">Jacky<br>Xing</h2>
+      <p class="small" style="margin-top:28px">IML230 Introduction to Visual Design · Fall 2026</p>
+    </div>
+    <div class="credits">
+      <div class="kicker" style="margin-bottom:14px">Project credits</div>
+      <div><strong>In the Mood for Love</strong><span class="small">Poster redesign by Jacky Xing. Film by Wong Kar-wai, starring Tony Leung Chiu-wai &amp; Maggie Cheung.</span></div>
+      <div><strong>Murder on the Orient Express</strong><span class="small">Cover design by Jacky Xing. Novel by Agatha Christie.</span></div>
+      <div><strong>California License Plate</strong><span class="small">Redesign by Jacky Xing.</span></div>
+      <div style="border-bottom:1px solid rgba(241,235,224,.2)"><span class="small">Layout set in Cormorant Garamond and Inter. Original titles and source works belong to their respective owners.</span></div>
+    </div>
+  </div>
+  <div class="folio"><span>Jacky Xing — Selected Works</span><span>08 / 08</span></div>
+</section>
+</body>
+</html>
